@@ -4,7 +4,6 @@ import os
 import csv
 from pathlib import Path
 from comms_proxy import Comms_Proxy
-import keyboard 
 
 # Imports for the watchdog that monitors dictionary file changes
 import threading
@@ -368,7 +367,7 @@ class Expansion_Engine:
         # Implement camel casing by sending backspace iff the last end key was a caret and the qwerd starts with an alpha character
         if self._last_end_key == "^" and qwerd and qwerd[0].isalpha():
             self._log.debug(f"I see a camel caser before {qwerd}")
-            keyboard.send("backspace")
+            self.key_output.send_backspace()
         # else:
             # self._log.debug(f"No camel caser off {qwerd}")
 
