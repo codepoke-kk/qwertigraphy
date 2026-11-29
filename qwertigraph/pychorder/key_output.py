@@ -23,3 +23,8 @@ class Key_Output:
     def log_no_action(self, qwerd, word, end_key):
         self._log.debug(f"No expansion for {qwerd} to {word}, ending with {end_key}")
         self.scribe.record_note(qwerd, word, end_key) 
+
+    def send_backspace(self, count=1):
+        self._log.debug(f"Sending {count} backspaces")
+        for _ in range(count):
+            keyboard.send("backspace")

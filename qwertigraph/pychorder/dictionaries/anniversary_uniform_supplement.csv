@@ -3745,6 +3745,7 @@ Glues,g-l-u-s,Glus,,qglsu,10
 Glove,g-l-v,Glv,,qglv,0
 Gloved,g-l-v-d,Glvd,,qdglv,0
 Gloving,g-l-v-\-h,Glvg,,qglv,0
+Glad to hear from you,g-l-~-u,Gl~u,,qglu~,0
 -Gram,<-g-m,Gm<,,q<gm,0
 Grandma,g-/-m-a,Gma,,qagm,0
 Grandmas,g-/-m-a-s,Gmas,,qagms,0
@@ -3800,6 +3801,12 @@ Grounds,g-r-nt-s,Grnds,,qdgnrs,51
 Greatness,g-r-n-e-s,Grnes,,qegnrs,899
 Greatnesses,g-r-n-e-s-s,Grness,,qegnrs,899
 Growing,g-r-o-\-h,Grog,,qgor,43
+Grope,g-r-o-p,Grop,,qgopr,0
+Groped,g-r-o-p-d,Gropd,,qgopr,0
+Groping,g-r-o-p-\-h,Gropg,,qgopr,0
+Groper,g-r-o-p-r,Gropr,,qgopr,0
+Gropers,g-r-o-p-r-s,Groprs,,qgoprs,0
+Gropes,g-r-o-p-s,Grops,,qgoprs,0
 Grows,g-r-o-s,Gros,,qgors,43
 Gross,g-r-o-s,Groso,o,qgors,43
 Great pleasures,g-r-p-s,Grps,,qgprs,14
@@ -4635,6 +4642,17 @@ Congrats,k-g-r-a-t-s,Kgrats,,qagkrst,0
 Congratulation,k-g-r-a-t-sh,Kgratz,,qagkrtz,0
 Congratulations,k-g-r-a-t-sh-s,Kgratzs,,qagkrstz,0
 Caiaphas,k-i-f-a-s,Kifas,,qafiks,0
+Conjured,k-j-u-d,Kjud,,qjku,1
+Conjuring,k-j-u-\-h,Kjug,,qjku,1
+Conjugate,k-j-u-g-t,Kjugt,,qgjktu,1
+Conjugated,k-j-u-g-t-d,Kjugtd,,qgjktu,1
+Conjugating,k-j-u-g-t-\-h,Kjugtg,,qgjktu,1
+Conjugator,k-j-u-g-t-r,Kjugtr,,qgjkrtu,1
+Conjugators,k-j-u-g-t-r-s,Kjugtrs,,qgjkrstu,1
+Conjugates,k-j-u-g-t-s,Kjugts,,qgjkstu,1
+Conjurer,k-j-u-r,Kjur,,qjkru,1
+Conjurers,k-j-u-r-s,Kjurs,,qjkrsu,1
+Conjures,k-j-u-s,Kjus,,qjksu,1
 Concatenate,k-k-a-t,Kkat,,qakt,4
 Concatenated,k-k-a-t-d,Kkatd,,qadkt,4
 Concatenating,k-k-a-t-\-h,Kkatg,,qagkt,4
@@ -5868,6 +5886,10 @@ Lines,l-a-n-s,Lins,,qilns,635
 Licensed,l-i-s2-n-s-d,Lisnsd,,qdilns,177
 Licensing,l-i-s2-n-s-\-h,Lisnsg,,qgilns,177
 Licenses,l-i-s2-n-s-s,Lisnss,,qilns,177
+Lighten,l-i-t-n,Litn,,qilnt,6
+Lightened,l-i-t-n-d,Litnd,,qilnt,6
+Lightening,l-i-t-n-\-h,Litng,,qilnt,6
+Lightens,l-i-t-n-s,Litns,,qilnst,6
 -Ological,<-l-j,Lj<,,q<jl,4
 -Ologically,<-l-j-e,Lje<,,q<ejl,4
 Legitimate,l-j-tm,Ljtm,,qjlmt,1
@@ -7481,6 +7503,8 @@ Unknowably,u-n-o-b-e,Nobe,,qbeno,316
 Knowably,n-o-b-e,Nobeo,o,qbeno,2
 Nobility,n-o-\-b,Nobi,i,qbino,2
 Noble,n-o-b-l,Nobl,,qblno,2
+Nobleman,n-o-b-l-m-a-n,Noblman,,qablmno,0
+Nobility,n-o-b-\-l,Noblo,o,qblno,2
 Nobles,n-o-b-l-s,Nobls,,qblnos,2
 Unknowable,u-n-o-b,Nobu,u,qbnou,0
 Interrogated,n-/-o-g-d,Nogd,,qdgno,6
@@ -7526,6 +7550,10 @@ Noncatholics,n-o-n-k-a-th-s,Nonkahs,,qahknos,0
 Unwanted,n-o-nt-t,Nontd,,qdnot,3135
 Non,n-o-n,Nonu,u,qnou,232
 Inoperative,n-o-pr-a-\-v,Noprav,,qanoprv,0
+Notate,n-o-t-a,Nota,,qanot,143
+Notated,n-o-t-a-d,Notad,,qanot,143
+Notating,n-o-t-a-\-h,Notag,,qanot,143
+Notates,n-o-t-a-s,Notas,,qanost,143
 Notably,n-o-t-b-e,Notbe,,qbenot,87
 Notebook,n-o-t-b-k,Notbk,,qbknot,0
 Notebooks,n-o-t-b-k-s,Notbks,,qbknost,0
@@ -8087,6 +8115,10 @@ Interviews,n-/-v-e-u-s,Nvus,,qnsuv,8
 Unavoidable,n-v-o-e-b,Nvyb,,qbnvy,98
 Unavoidably,n-v-o-e-b-e,Nvybe,,qbenvy,98
 Unavoidably,n-v-o-e-e,Nvye,,qenvy,98
+Noun,n-a-u-n,Nwn,,qnw,2
+Nouned,n-a-u-n-d,Nwnd,,qnw,2
+Nouning,n-a-u-n-\-h,Nwng,,qnw,2
+Nouns,n-a-u-n-s,Nwns,,qnsw,2
 Inexactly,n-e-s2-a-k-e,Nxake,,qaeknx,392
 Inexhaustibly,n-e-s2-o-s-b-e,Nxosbe,,qbenosx,0
 Unexpectedly,n-e-s-p-/-t-e,Nxpde,,qdenpx,351
@@ -10662,11 +10694,15 @@ Reproduce,r-pr-o-d-u-s,Rprodus,,qdoprsu,2
 Reproduced,r-pr-o-d-u-s-d,Rprodusd,,qdoprsu,2
 Reproducing,r-pr-o-d-u-s-\-h,Rprodusg,,qdgoprsu,2
 Reproduces,r-pr-o-d-u-ss,Rproduss,,qdoprsu,0
+Reproductive,r-pr-o-k-v,Rprokv,,qkoprv,1
+Reproductively,r-pr-o-k-v-e,Rprokve,,qekoprv,1
 Repurpose,r-pr-p,Rprp,,qpr,108
 Repurposed,r-pr-p-d,Rprpd,,qdpr,108
 Repurposing,r-pr-p-\-h,Rprpg,,qgpr,108
 Repurposes,r-pr-p-s,Rprps,,qprs,108
 Reports,r-pr-s,Rprs,,qprs,101
+Reproduction,r-pr-u-k-sh,Rprukz,,qkpruz,1
+Reproductions,r-pr-u-k-sh-s,Rprukzs,,qkprsuz,1
 Replies,r-e-p-s,Rps,,qprs,6
 Represents,r-p-s,Rpso,o,qoprs,6
 Republics,r-p-s,Rpsqk,,qprs,4
@@ -11405,6 +11441,8 @@ Surprising,s-e-pr-i-s-\-h,Seprisg,,qegiprs,104
 Surprisingly,s-e-pr-i-s-\-h-e,Seprishe,,qehiprs,3
 Surprises,s-e-pr-i-s-s,Sepriss,,qeiprs,104
 Separateness,s-e-pr-n-s,Seprns,,qenprs,0
+Separator,s-e-pr-r,Seprr,,qeprs,175
+Separators,s-e-pr-r-s,Seprrs,,qeprs,175
 Separates,s-e-pr-s,Seprs,,qeprs,175
 Separatist,s-e-pr-t-s-t,Seprtst,,qeprst,0
 Separatists,s-e-pr-t-s-t-s,Seprtsts,,qeprst,0
@@ -12062,6 +12100,8 @@ Surrounded,s-r-nt-d,Srndd,,qdnrs,4
 Surrounding,s-r-nt-\-h,Srndg,,qdnrs,4
 Surroundings,s-r-nt-\-h-s,Srndgs,,qdgnrs,4
 Surrounds,s-r-nt-s,Srnds,,qdnrs,4
+Surrogate,s-r-o-g-t,Srogt,,qgorst,
+Surrogates,s-r-o-g-t-s,Srogts,,qgorst,
 -Selves,<-ss,Ss<,,q<s,5
 Systematic,s2s-\-a,Ssa,,qas,5
 Society,ss2,Sse,e,qes,5
@@ -12684,6 +12724,7 @@ Teller,t-e-r,Ter,,qert,2
 Terrify,t-e-r-f,Terf,,qefrt,13
 Terrified,t-e-r-f-d,Terfd,,qdefrt,13
 Terrifying,t-e-r-f-\-h,Terfg,,qefgrt,13
+Terrifyingly,t-e-r-f-\-h-e,Terfge,,qefgrt,13
 Terrifies,t-e-r-f-s,Terfs,,qefrst,13
 Terror,t-e-r-r,Terr,,qert,11
 Terrorist,t-e-r-r-e-s,Terres,,qerst,11
@@ -13112,6 +13153,10 @@ Transsexually,^-t-\-s-e-s-l-e,Tsxle,,qelstx,0
 Transsexuality,^-t-\-s-e-s-\-l,Tsxlo,o,qlostx,0
 Transsexuals,^-t-\-s-e-s-l-s,Tsxls,,qlstx,0
 Tuberculosis,t-u-b-r-k-ss,Tubrkss,,qbkrstu,44
+Toothbrush,t-u-th-br,Tuhbr,,qbhrtu,3
+Toothbrushed,t-u-th-br-d,Tuhbrd,,qbhrtu,3
+Toothbrushing,t-u-th-br-\-h,Tuhbrg,,qbhrtu,3
+Toothbrushes,t-u-th-br-s,Tuhbrs,,qbhrstu,3
 Toothed,t-u-th-d,Tuhd,,qdhtu,3
 Toothing,t-u-th-\-h,Tuhg,,qghtu,3
 Toothes,t-u-th-s,Tuhs,,qhstu,3
