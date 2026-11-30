@@ -897,6 +897,17 @@ Banishing,b-a-n-sh-\-h,Banzg,,qabnz,90904
 Banishment,b-a-n-sh-m,Banzm,,qabmnz,90904
 Banishments,b-a-n-sh-m-s,Banzms,,qabmnsz,90904
 Banishes,b-a-n-sh-s,Banzs,,qabnsz,90904
+Barrage,b-a-r-a-j,Baraj,,qabjr,0
+Barraged,b-a-r-a-j-d,Barajd,,qabjr,0
+Barraging,b-a-r-a-j-\-h,Barajg,,qabjr,0
+Barrager,b-a-r-a-j-r,Barajr,,qabjr,0
+Barragers,b-a-r-a-j-r-s,Barajrs,,qabjrs,0
+Barrages,b-a-r-a-j-s,Barajs,,qabjrs,0
+Barraged,b-a-r-a-sh-d,Barazd,,qabrz,0
+Barraging,b-a-r-a-sh-\-h,Barazg,,qabrz,0
+Barrager,b-a-r-a-sh-r,Barazr,,qabrz,0
+Barragers,b-a-r-a-sh-r-s,Barazrs,,qabrsz,0
+Barrages,b-a-r-a-sh-s,Barazs,,qabrsz,0
 Baseline,b-a-s-l,Basl,,qabls,0
 Baselined,b-a-s-l-d,Basld,,qabls,0
 Baselining,b-a-s-l-\-h,Baslg,,qabls,0
@@ -1091,6 +1102,8 @@ Bloody,bl-u-d-e,Blude,,qbdelu,0
 Bloodied,bl-u-d-e-d,Bluded,,qbdelu,0
 Bloods,bl-u-d-s,Bluds,,qbdlsu,0
 Bluetooth,bl-u-t-u-th,Blutuh,,qbhltu,
+Basename,b-n-a,Bna,,qabn,92068
+Basenames,b-n-a-s,Bnas,,qabns,92068
 Bunched,b-n-ch-d,Bncd,,qbcn,4
 Bunching,b-n-ch-\-h,Bncg,,qbcn,4
 Buncher,b-n-ch-r,Bncr,,qbcnr,4
@@ -4225,6 +4238,7 @@ Isolation,i-s-o-l-a-sh,Isolz,,qilosz,0
 Isolations,i-s-o-l-a-sh-s,Isolzs,,qilosz,0
 -Age,<-j,J<,,q<j,0
 Jasmine,j-a-s-mn,Jasmn,,qajmns,0
+Java,j-a-v,Jav,,qajv,90159
 Jealousy,j-e-l-u-s-e,Jeluse,,qejlsu,2
 Jealously,j-e-l-u-s-e,Jeluseo,o,qejlosu,0
 Jealousies,j-e-l-u-s-e-s,Jeluses,,qejlsu,2
@@ -4801,6 +4815,7 @@ Claude Risks,k-l-o-d-k-s,Klodks,,qdklos,92068
 Clauder,k-l-o-d-r,Klodr,,qdklor,92068
 Clauders,k-l-o-d-r-s,Klodrs,,qdklors,92068
 Claudes,k-l-o-d-s,Klods,,qdklos,92068
+Claude --continue,k-l-o-d-~,Klod~,,qdklo~,92068
 Clothed,k-l-o-th-d,Klohd,,qdhklo,3
 Clothing,k-l-o-th-\-h,Klohg,,qghklo,3
 Cloth,k-l-o-th,Kloho,o,qhklo,3
@@ -8238,7 +8253,13 @@ Offline,o-f-l-a-n,Oflan,,qaflno,73
 Awfully,o-f-l-e,Ofle,,qeflo,73
 Offline,o-f-l-i-n,Oflin,,qfilno,73
 Overflow,^-o-\-f-l-o,Oflo,,qflo,0
-Overflowed,^-o-\-f-l-o-d,Oflod,,qdflo,0
+Offload,o-f-l-o-d,Oflod,,qdflo,90159
+Offloaded,o-f-l-o-d-d,Oflodd,,qdflo,90159
+Offloading,o-f-l-o-d-\-h,Oflodg,,qdflo,90159
+Overflow,^-o-\-f-l-o-d,Oflodo,o,qdflo,0
+Offloader,o-f-l-o-d-r,Oflodr,,qdflor,90159
+Offloaders,o-f-l-o-d-r-s,Oflodrs,,qdflors,90159
+Offloads,o-f-l-o-d-s,Oflods,,qdflos,90159
 Overflowing,^-o-\-f-l-o-\-h,Oflog,,qfglo,0
 Overflows,^-o-\-f-l-o-s,Oflos,,qflos,0
 Offhanded,o-f-nt-d,Ofndd,,qdfno,73
@@ -8773,6 +8794,7 @@ Pedestals,p-d-e-s-t-l-s,Pdestls,,qdelpst,0
 Paradoxical,p-/-d-o-x-\-k,Pdoxk,,qdkopx,0
 Paradoxically,p-/-d-o-x-\-k-e,Pdoxke,,qdekopx,0
 Paradoxes,p-/-d-o-x-s,Pdoxs,,qdopsx,0
+Peachy,p-e-ch-e,Pece,,qcep,14
 Picked,p-e-k-d,Pekd,,qdekp,202
 Picking,p-e-k-\-h,Pekg,,qegkp,202
 Pickle,p-e-k-l,Pekl,,qeklp,92493
