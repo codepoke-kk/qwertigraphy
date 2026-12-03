@@ -1573,6 +1573,9 @@ Decoded,d-e-k-o-t-d,Dekodd,,qdeko,3
 Decoding,d-e-k-o-t-\-h,Dekodg,,qdegko,3
 Decodes,d-e-k-o-t-s,Dekods,,qdekos,3
 Decomposition,d-e-k-p-o-sh,Dekpoz,,qdekopz,0
+Decreased,d-e-k-r-e-s-d,Dekresd,,qdekrs,0
+Decreasing,d-e-k-r-e-s-\-h,Dekresg,,qdekrs,0
+Decreases,d-e-k-r-e-s-s,Dekress,,qdekrs,0
 Deconstruct,d-e-k-s2-/-k,Deksk,,qdeks,0
 Deconstructed,d-e-k-s2-/-k-d,Dekskd,,qdeks,0
 Deconstructing,d-e-k-s2-/-k-\-h,Dekskg,,qdegks,0
@@ -1810,6 +1813,10 @@ Decoded,d-k-o-t-d,Dkodd,,qdko,3
 Decoding,d-k-o-t-\-h,Dkodg,,qdgko,3
 Decodes,d-k-o-t-s,Dkods,,qdkos,3
 Decryptor,d-/-k-r,Dkr,,qdkr,36
+Decrease,d-k-r-e-s,Dkres,,qdekrs,0
+Decreased,d-k-r-e-s-d,Dkresd,,qdekrs,0
+Decreasing,d-k-r-e-s-\-h,Dkresg,,qdekrs,0
+Decreases,d-k-r-e-s-s,Dkress,,qdekrs,0
 Detractor,d-/-k-r,Dkro,o,qdkor,6
 Decryptors,d-/-k-r-s,Dkrs,,qdkrs,36
 Detractors,d-/-k-r-s,Dkrso,o,qdkors,6
@@ -3827,6 +3834,8 @@ Grouped,g-r-u-p-d,Grupd,,qdgpru,1355
 Grouping,g-r-u-p-\-h,Grupg,,qgpru,1355
 Groups,g-r-u-p-s,Grups,,qgprsu,1355
 Groupings,g-r-u-p-\-h-s,Grupz,,qgpruz,1355
+Gullible,g-u-l-b,Gulb,,qbglu,
+Gullibility,g-u-l-\-b,Gulbo,,qbglou,
 Governed,g-v-d,Gvd,,qdgv,17
 Governing,g-v-\-h,Gvg,,qgv,17
 Governmentally,g-v-/-m-e,Gvme,,qegmv,0
@@ -6700,6 +6709,7 @@ Misinterpreting,m-s2-n-/-p-\-h,Msnpg,,qgmnps,1
 Misinterprets,m-s2-n-/-p-s,Msnps,,qmnps,1
 Misinterpretation,m-s2-n-/-p-sh,Msnpz,,qmnpsz,1
 Misinterpretations,m-s2-n-/-p-sh-s,Msnpzs,,qmnpsz,0
+Microsoft,m-s-o-f,Msof,,qfmos,11
 Misplace,m-s-p-l-a-s,Msplas,,qalmps,0
 Misplaced,m-s-p-l-a-s-d,Msplasd,,qadlmps,0
 Misplacing,m-s-p-l-a-s-\-h,Msplasg,,qaglmps,0
@@ -11705,6 +11715,15 @@ Scraped,s2-k-r-a-p-d,Skrapd,,qadkprs,92554
 Scraping,s2-k-r-a-p-\-h,Skrapg,,qagkprs,92554
 Scrapes,s2-k-r-a-p-s,Skraps,,qakprs,92554
 Scribed,s2-k-r-d,Skrd,,qdkrs,3
+Screened,s2-k-r-e-n-d,Skrend,,qeknrs,4
+Screening,s2-k-r-e-n-\-h,Skreng,,qeknrs,4
+Screener,s2-k-r-e-n-r,Skrenr,,qeknrs,4
+Screeners,s2-k-r-e-n-r-s,Skrenrs,,qeknrs,4
+Screens,s2-k-r-e-n-s,Skrens,,qeknrs,4
+Screenshot,s2-k-r-e-n-sh,Skrenz,,qeknrsz,4
+Screenshoted,s2-k-r-e-n-sh-d,Skrenzd,,qeknrsz,4
+Screenshoting,s2-k-r-e-n-sh-\-h,Skrenzg,,qeknrsz,4
+Screenshots,s2-k-r-e-n-sh-s,Skrenzs,,qeknrsz,4
 Scribing,s2-k-r-\-h,Skrg,,qgkrs,3
 Scroll,s-k-r-o-l,Skrol,,qklors,0
 Scrollable,s-k-r-o-l-b,Skrolb,,qbklors,0
@@ -13509,6 +13528,7 @@ Unsecureably,u-s2-e-k-r-b-e,Usekrbe,,qbekrsu,232
 Unsecured,u-s2-e-k-r-d,Usekrd,,qekrsu,232
 Unsecuring,u-s2-e-k-r-\-h,Usekrg,,qekrsu,232
 Unsecures,u-s2-e-k-r-s,Usekrs,,qekrsu,232
+Yourself,u-s-f,Usf,,qfsu,180
 Underside,u-/-s-i,Usio,o,qiosu,0
 Undersides,u-/-s-i-s,Usis,,qisu,0
 Underscore,u-\-s-k-o-r,Uskor,,qkorsu,1
@@ -13531,6 +13551,7 @@ Understandably,u-/-s2-tn-b-e,Ustnbe,,qbenstu,0
 Understands,u-/-s2-tn-s,Ustns,,qnstu,1098
 Understandings,u-/-s2-tn-\-sh,Ustnz,,qdnsuz,1098
 Understates,^-u-\-s2-t-s,Usts,,qstu,295
+Yourselves,u-s-v-s,Usvs,,qsuv,14
 Undertaking,u-/-t-a-k-\-h,Utakg,,qagktu,1
 Undertakings,u-/-t-a-k-\-h-s,Utakgs,,qagkstu,1
 Undertaken,u-/-t-a-k-n,Utakn,,qakntu,0
