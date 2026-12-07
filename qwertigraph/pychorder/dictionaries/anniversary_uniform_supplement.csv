@@ -5626,6 +5626,14 @@ Keyword,k-e-u-d,Kud,,qdku,818
 Keyworded,k-e-u-d-d,Kudd,,qdku,818
 Keywording,k-e-u-d-\-h,Kudg,,qdgku,818
 Keywords,k-e-u-d-s,Kuds,,qdksu,818
+Cooked,k-u-k-d,Kukd,,qku,0
+Cookie,k-u-k-e,Kuke,,qeku,90556
+Cookies,k-u-k-e-s,Kukes,,qeksu,90556
+Cooking,k-u-k-\-h,Kukg,,qku,0
+Cooke,k-u-k,Kuko,o,qkou,91586
+Cooker,k-u-k-r,Kukr,,qkru,0
+Cookers,k-u-k-r-s,Kukrs,,qkrsu,0
+Cooks,k-u-k-s,Kuks,,qksu,0
 Colored,k-u-l-d,Kuld,,qdklu,591
 Coloring,k-u-l-\-h,Kulg,,qgklu,591
 Colors,k-u-l-s,Kuls,,qklsu,591
@@ -8980,6 +8988,9 @@ Upload,p-l-o-d,Plod,,qdlop,41
 Uploaded,p-l-o-d-d,Plodd,,qdlop,41
 Uploading,p-l-o-d-\-h,Plodg,,qdglop,41
 Uploads,p-l-o-d-s,Plods,,qdlops,41
+Plausible,pl-o-s-b,Plosb,,qblops,91586
+Plausibly,pl-o-s-b-e,Plosbe,,qbelops,91586
+Plausibility,pl-o-s-\-b,Plosbo,,qblops,91586
 Pleases,pl-s,Pls,,qlps,6
 Pulsed,pl-s-d,Plsd,,qdlps,0
 Pulsing,pl-s-\-h,Plsg,,qglps,0
