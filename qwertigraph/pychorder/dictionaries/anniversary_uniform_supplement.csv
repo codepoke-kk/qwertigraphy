@@ -496,6 +496,10 @@ Annihilationism,a-n-i-l-a-sh-s-m,Anilzsm,,qailmnsz,1
 Angel,a-n-j-l,Anjl,,qajln,6
 Angelic,a-n-j-l-k,Anjlk,,qajkln,0
 Angels,a-n-j-l-s,Anjls,,qajlns,6
+Analytic,a-n-l-\-a,Anla,,qaln,0
+Analytically,a-n-l-\-a-e,Anlae,,qaeln,0
+Analytics,a-n-l-\-a-s,Anlas,,qalns,0
+Analyst,a-n-l-e-s,Anles,,qaelns,0
 Analyst,a-n-l-e-s,Anleso,o,qaelnos,0
 Analysts,a-n-l-e-s-s,Anless,,qaelns,0
 Analyze,a-n-l-i-s,Anlis,,qailns,25
@@ -7486,6 +7490,12 @@ Encryptions,n-\-k-\-sh-s,Nkzs,,qknsz,1
 Unconscious,n-k-sh-u-s,Nkzus,,qknsuz,4
 Unconsciously,n-k-sh-u-s-e,Nkzuse,,qeknsuz,4
 Unlikely,n-l-a-e,Nlae,,qaeln,4661
+Enlarge,n-l-a-j,Nlaj,,qajln,118
+Enlarged,n-l-a-j-d,Nlajd,,qajln,118
+Enlarging,n-l-a-j-\-h,Nlajg,,qajln,118
+Enlarger,n-l-a-j-r,Nlajr,,qajlnr,118
+Enlargers,n-l-a-j-r-s,Nlajrs,,qajlnrs,118
+Enlarges,n-l-a-j-s,Nlajs,,qajlns,118
 Enlightenment,n-l-i-m,Nlim,,qilmn,0
 Enlightened,n-l-i-n-d,Nlind,,qdiln,0
 Enlightening,n-l-i-n-\-h,Nling,,qgiln,0
@@ -9268,8 +9278,7 @@ Prescription,pr-e-s2-k-r-sh,Preskrz,,qekprsz,3
 Prescriptions,pr-e-s2-k-r-sh-s,Preskrzs,,qekprsz,0
 Presser,pr-e-s-r,Presr,,qeprs,6
 Pressers,pr-e-s-r-s,Presrs,,qeprs,6
-Presses,pr-e-s-s,Press,,qeprs,6
-Precise,pr-e-ss,Presso,o,qeoprs,200
+Presses,pr-e-s-s,Presso,o,qeoprs,6
 Priest,pr-e-s-t,Prest,,qeprst,0
 Priested,pr-e-s-t-d,Prestd,,qdeprst,0
 Priesting,pr-e-s-t-\-h,Prestg,,qegprst,0
@@ -9406,6 +9415,8 @@ Projected,pr-j-k-d,Prjkd,,qdjkpr,633
 Projecting,pr-j-k-\-h,Prjkg,,qgjkpr,633
 Projectile,pr-j-k-i-l,Prjkil,,qijklpr,0
 Projectiles,pr-j-k-i-l-s,Prjkils,,qijklprs,0
+Projector,pr-j-k-r,Prjkr,,qjkpr,633
+Projectors,pr-j-k-r-s,Prjkrs,,qjkprs,633
 Projects,pr-j-k-s,Prjks,,qjkprs,633
 Projective,pr-j-k-v,Prjkv,,qjkprv,633
 Projectively,pr-j-k-v-e,Prjkve,,qejkprv,633
@@ -10387,6 +10398,12 @@ Recursion,r-e-k-r-s-sh,Rkrsiz,i,qikrsz,26
 Recursions,r-e-k-r-s-sh-s,Rkrsizs,i,qikrsz,26
 Recursive,r-e-k-r-s-v,Rkrsv,,qkrsv,26
 Recursively,r-e-k-r-s-v-e,Rkrsve,,qekrsv,26
+Recruit,r-k-r-u,Rkru,,qkru,
+Recruited,r-k-r-u-d,Rkrud,,qkru,
+Recruiting,r-k-r-u-\-h,Rkrug,,qkru,
+Recruiter,r-k-r-u-r,Rkrur,,qkru,
+Recruiters,r-k-r-u-r-s,Rkrurs,,qkrsu,
+Recruits,r-k-r-u-s,Rkrus,,qkrsu,
 Works,r-k-s,Rks,,qkrs,5288
 Reconciliation,r-k-s-e-l-ea-sh,Rkselez,,qeklrsz,0
 Reconciliations,r-k-s-e-l-ea-sh-s,Rkselezs,,qeklrsz,0
@@ -13325,6 +13342,10 @@ Usefully,e-u-f-e,Ufe,,qefu,76
 Unfalsifiable,u-f-o-s-f-b,Ufosfb,,qbfosu,2
 Unfalsifiably,u-f-o-s-f-b-e,Ufosfbe,,qbefosu,0
 Underfoot,u-/-f-u-t,Ufut,,qftu,0
+Ugliness,u-g-e-n,Ugen,,qegnu,1
+Ugliness,u-g-e-n-e-s,Ugenes,,qegnsu,1
+Uglinesses,u-g-e-n-e-s-s,Ugeness,,qegnsu,1
+Uglinesses,u-g-e-n-s,Ugens,,qegnsu,1
 Younger,u-ng-e2,Ugeo,o,qegou,1
 Youngest,u-ng-e-s,Uges,,qegsu,1
 Using,e-u-\-h,Ugo,o,qgou,1182
