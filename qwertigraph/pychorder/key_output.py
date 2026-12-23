@@ -28,3 +28,8 @@ class Key_Output:
         self._log.debug(f"Sending {count} backspaces")
         for _ in range(count):
             keyboard.send("backspace")
+
+    def send_word(self, word):
+        self._log.debug(f"Sending word {word} directly")
+        keyboard.write(word)
+        

@@ -364,15 +364,16 @@ class Expansion_Engine:
             qwerd += key
         self._log.debug(f"Qwerd: {qwerd}")
 
-        # Implement camel casing by sending backspace iff the last end key was a caret and the qwerd starts with an alpha character
-        if self._last_end_key == "^" and qwerd and qwerd[0].isalpha():
-            self._log.debug(f"I see a camel caser before {qwerd}")
-            self.key_output.send_backspace()
-        # else:
-            # self._log.debug(f"No camel caser off {qwerd}")
-
         replay_output = ''
         if qwerd in self.expansions:
+            
+            # Implement camel casing by sending backspace iff the last end key was a caret and the qwerd starts with an alpha character
+            if self._last_end_key == "^" and qwerd and qwerd[0].isalpha():
+                self._log.debug(f"I see an expandable camel caser before {qwerd}")
+                self.key_output.send_backspace()
+            # else:
+                # self._log.debug(f"No camel caser off {qwerd}")
+
             # We will expand this and return the expansion to the caller
             self._log.debug(f"Sending to keyout {qwerd}")
             # Handle contractions
@@ -400,6 +401,16 @@ class Expansion_Engine:
             self.expansion_count += 1
             replay_output = self.expansions[qwerd]
         else:
+            # Implement camel casing with non-expansions in a more complex way 
+            # by sending backspace iff the last end key was a caret and the qwerd starts with an alpha character
+            if self._last_end_key == "^" and qwerd and qwerd[0].isalpha():
+                self._log.debug(f"I see a non-expandable camel caser before {qwerd}")
+                self.key_output.send_backspace(len(qwerd) + 1)
+                self.key_output.send_word(qwerd)
+            else:
+                self._log.debug(f"No camel caser off non-expandable {qwerd}")
+
+
             if qwerd in self.reverse_hints:
                 self._log.debug(f"Qwerd {qwerd} not found, but reverse hint exists: {self.reverse_hints[qwerd]}")
                 self.key_output.log_no_action(f"<{self.reverse_hints[qwerd]}>", qwerd, end_key)
